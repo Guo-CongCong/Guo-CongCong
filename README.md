@@ -1,30 +1,24 @@
 # 你好，我是 Guo-CongCong
 
-专注于 AI 工具与提示词工程的开发者。
+一个在代码与文字之间来回散步的人。
 
-- 代表项目：**dsh-prompt-enhancer** — DeepSeek Harness 提示词增强插件
-- 项目方向：Prompt Engineering / AI 工具 / 本地规则 + BYOK 云端增强
-- 涉及技术：TypeScript · Node.js · Python · React
+我喜欢把模糊的想法整理成清晰的结构，也喜欢写一点让日常更顺手的小工具。关注人与 AI 之间的表达方式，偶尔琢磨提示词，偶尔发呆。
 
-## 代表项目
+## 关于我
 
-### dsh-prompt-enhancer
+- 相信：简单、直接、少即是多
+- 喜欢：清晰的逻辑、顺手的小工具、恰好的留白
+- 正在：学着把话说清楚，也把事做完整
 
-把一句话扩写成可执行任务书：本地规则兜底，支持 BYOK 云端增强。
+## 技术栈
 
-[![界面预览](https://raw.githubusercontent.com/Guo-CongCong/dsh-prompt-enhancer/v0.53.36/docs/shots/01-panel.png)](https://github.com/Guo-CongCong/dsh-prompt-enhancer)
-
-- 类型：DeepSeek Harness 插件（TypeScript / Node.js）
-- 特性：本地规则 + BYOK 云端增强；含真实界面截图与录屏演示
-- 链接：[README](https://github.com/Guo-CongCong/dsh-prompt-enhancer#readme) · [最新 Release](https://github.com/Guo-CongCong/dsh-prompt-enhancer/releases)
-
-### RAG_System
-
-智枢书房：基于 FastAPI + LangChain + Chroma + 本地 Qwen2.5 的可离线 RAG 问答系统，前端 React 18 + TypeScript + Vite，含 SSE 溯源、语义缓存、Prometheus 监控与质量评估。
-
-- 类型：本地 RAG 问答系统（Python / FastAPI + React / TypeScript）
-- 特性：父子文档切片、引用溯源、语义缓存、PII 脱敏、Docker 部署
-- 链接：[仓库](https://github.com/Guo-CongCong/RAG_System)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
 ## 联系
 
