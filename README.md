@@ -1,16 +1,16 @@
-# 你好，我是 Guo-CongCong
+# Hi, I'm Guo-CongCong
 
-一个在代码与文字之间来回散步的人。
+Someone who likes to wander back and forth between code and words.
 
-我喜欢把模糊的想法整理成清晰的结构，也喜欢写一点让日常更顺手的小工具。关注人与 AI 之间的表达方式，偶尔琢磨提示词，偶尔发呆。
+I like turning fuzzy ideas into clear structures, and I like writing small tools that make everyday life a little smoother. I'm interested in how people and AI express themselves to each other — sometimes I play with prompts, sometimes I just zone out.
 
-## 关于我
+## About Me
 
-- 相信：简单、直接、少即是多
-- 喜欢：清晰的逻辑、顺手的小工具、恰好的留白
-- 正在：学着把话说清楚，也把事做完整
+- Believe: simple, direct, less is more
+- Like: clear logic, handy little tools, just the right amount of blank space
+- Currently: learning to say things clearly, and to see things through to the end
 
-## 技术栈
+## Tech Stack
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
@@ -31,6 +31,6 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-## 联系
+## Contact
 
-- GitHub：[@Guo-CongCong](https://github.com/Guo-CongCong)
+- GitHub: [@Guo-CongCong](https://github.com/Guo-CongCong)
